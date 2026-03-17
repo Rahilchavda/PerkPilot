@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+.env
+
+# Node
+node_modules/
+dist/
+
+# Mac
+.DS_Store
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Data
+*.sqlite3
+
+# ML
+*.pt
+*.bin
+*.h5
